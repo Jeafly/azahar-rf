@@ -14,7 +14,7 @@ not required.
 
 | | release | profile | relWithDebInfo / debug |
 |---|---|---|---|
-| Package | `io.github.rfandango.azahar` | `io.github.rfandango.azahar` | `io.github.rfandango.azahar.debug` |
+| Package | `io.github.rfandango.azahar.zh` | `io.github.rfandango.azahar.zh` | `io.github.rfandango.azahar.zh.debug` |
 | Launcher name | Azahar RF | Azahar RF | Azahar RF |
 | Native code | `RelWithDebInfo` (-O2, LTO) | same, plus frame pointers | same (debug: -O0) |
 | Java/Kotlin | R8 | R8 | not optimized |
@@ -59,7 +59,7 @@ this.
 
 ## Reading a system trace
 
-The threads that matter, all in the `io.github.rfandango.azahar` process:
+The threads that matter, all in the `io.github.rfandango.azahar.zh` process:
 
 | Thread | Does |
 |---|---|
@@ -192,7 +192,7 @@ Counters say how much work a frame is; a frame dump says what the work is. Chang
 two VBlanks as text to the app's external files directory:
 
     adb shell setprop debug.azahar.dump_frame $(date +%s)
-    adb pull /sdcard/Android/data/io.github.rfandango.azahar/files/frame-dump-<value>.txt
+    adb pull /sdcard/Android/data/io.github.rfandango.azahar.zh/files/frame-dump-<value>.txt
 
 The dump lists, in order, every PICA command list, draw (render target, viewport, depth,
 stencil, blend and lighting state, vertex shader, texture formats), memory fill, display
@@ -331,7 +331,7 @@ To look at the sound itself, any new value of `debug.azahar.record_audio` record
 twelve seconds of what is handed to the device:
 
     adb shell setprop debug.azahar.record_audio $(date +%s)
-    adb pull /sdcard/Android/data/io.github.rfandango.azahar/files/audio-<value>.raw
+    adb pull /sdcard/Android/data/io.github.rfandango.azahar.zh/files/audio-<value>.raw
 
 The file is raw 16 bit stereo at 32728 Hz. A stretch of identical samples in the middle of
 sound is a gap that was filled by repeating the last sample, which is heard as a crack; a

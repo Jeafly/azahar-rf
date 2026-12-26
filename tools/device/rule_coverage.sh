@@ -10,7 +10,7 @@
 #
 # Optional environment:
 #   ADB              adb binary (default: adb)
-#   PKG              package name (default: io.github.rfandango.azahar)
+#   PKG              package name (default: io.github.rfandango.azahar.zh)
 #   USER_DIR         app user folder on device (default: /sdcard/Documents/Azahar RF)
 #   OUT_DIR          local directory for pulled logs/screenshots (default: /tmp/azahar-coverage)
 #   RUN_SECS         seconds to run after boot/inputs (default: 25)
@@ -32,7 +32,7 @@ fi
 [ -n "${ROM_TREE_URI:-}" ] || { echo "ROM_TREE_URI is not set: not run"; exit 2; }
 
 ADB=${ADB:-adb}
-PKG=${PKG:-io.github.rfandango.azahar}
+PKG=${PKG:-io.github.rfandango.azahar.zh}
 USER_DIR=${USER_DIR:-/sdcard/Documents/Azahar RF}
 OUT_DIR=${OUT_DIR:-/tmp/azahar-coverage}
 RUN_SECS=${RUN_SECS:-25}

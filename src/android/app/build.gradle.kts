@@ -230,9 +230,10 @@ android {
             isDefault = true
             dimension = "version"
             versionNameSuffix = "-vanilla"
-            // This is a personal fork: a package name of its own, so that it installs alongside
-            // Azahar (org.azahar_emu.azahar). Its name is in src/vanilla/res.
-            applicationId = "io.github.rfandango.azahar"
+            // Simplified Chinese coexistence build: a package name of its own, so that it installs
+            // alongside Azahar (org.azahar_emu.azahar) and upstream Azahar RF. Its name is in
+            // src/vanilla/res.
+            applicationId = "io.github.rfandango.azahar.zh"
         }
         register("googlePlay") {
             dimension = "version"
