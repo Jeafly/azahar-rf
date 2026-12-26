@@ -1,0 +1,1582 @@
+[
+  {
+    "key": "app_disclaimer",
+    "zh": "本软件可运行 Nintendo 3DS 掌机的应用程序，不包含任何游戏。\\n\\n开始模拟前，请选择一个文件夹来存储 Azahar 的用户数据。"
+  },
+  {
+    "key": "custom_driver_non_adreno_warning",
+    "zh": "检测到非 Adreno GPU"
+  },
+  {
+    "key": "custom_driver_non_adreno_warning_description",
+    "zh": "大多数自定义驱动是为 Qualcomm Adreno GPU 构建的，请仅安装适用于您的 GPU 的驱动。如果驱动加载失败，Azahar 会回退到系统驱动。如果应用崩溃，请选择 \\\"系统 GPU 驱动\\\"。"
+  },
+  {
+    "key": "games_folders_message",
+    "zh": "Azahar 会列出这些文件夹中的应用。从列表中移除文件夹不会删除任何内容。"
+  },
+  {
+    "key": "games_folders_empty",
+    "zh": "尚未添加文件夹"
+  },
+  {
+    "key": "add_games_folder",
+    "zh": "添加文件夹"
+  },
+  {
+    "key": "remove_games_folder",
+    "zh": "从列表中移除"
+  },
+  {
+    "key": "games_folder_already_added",
+    "zh": "此文件夹已在列表中"
+  },
+  {
+    "key": "citra_description",
+    "zh": "开源 3DS 模拟器\\n依据 GPLv3 或更高版本授权"
+  },
+  {
+    "key": "preferences_network",
+    "zh": "网络"
+  },
+  {
+    "key": "web_api_url",
+    "zh": "Web API 地址"
+  },
+  {
+    "key": "web_api_url_description",
+    "zh": "用于公共房间功能的 Web API 地址"
+  },
+  {
+    "key": "network_token",
+    "zh": "网络令牌"
+  },
+  {
+    "key": "network_token_description",
+    "zh": "用于公共房间功能的令牌"
+  },
+  {
+    "key": "username_uses_system",
+    "zh": "此属性与 3DS 系统的用户名关联。"
+  },
+  {
+    "key": "username_invalid",
+    "zh": "用户名无效。长度必须为 4 到 20 个字母或数字。"
+  },
+  {
+    "key": "notifications_permission",
+    "zh": "通知"
+  },
+  {
+    "key": "notifications_permission_description",
+    "zh": "请使用下方按钮授予通知权限。"
+  },
+  {
+    "key": "filesystem_permission_warning_description",
+    "zh": "Azahar 需要此设备上的文件管理权限，以存储和管理其数据。\\n\\n请先授予 \\\"文件系统\\\" 权限，然后再继续。"
+  },
+  {
+    "key": "filesystem_permission",
+    "zh": "文件系统"
+  },
+  {
+    "key": "filesystem_permission_description",
+    "zh": "请在下方授予文件系统权限，以允许 Azahar 存储文件。"
+  },
+  {
+    "key": "lan_permission",
+    "zh": "本地网络访问"
+  },
+  {
+    "key": "lan_permission_description",
+    "zh": "授予本地网络访问权限，以便连接真实的 3DS 掌机进行系统设置及使用其他功能。"
+  },
+  {
+    "key": "lan_warning_description",
+    "zh": "Azahar 需要本地网络访问权限，以便连接真实的 3DS 掌机进行系统设置及使用其他功能。"
+  },
+  {
+    "key": "missing_permissions",
+    "zh": "缺少权限"
+  },
+  {
+    "key": "select_citra_user_folder_description",
+    "zh": "请使用下方按钮选择您的用户数据目录。"
+  },
+  {
+    "key": "selecting_user_directory_without_write_permissions",
+    "zh": "您已失去用户数据目录的写入权限，存档和其他信息都存储在该目录中。这可能会在部分应用或 Android 更新后发生。请重新选择该目录以恢复权限，然后继续。"
+  },
+  {
+    "key": "invalid_selection",
+    "zh": "无效选择"
+  },
+  {
+    "key": "invalid_user_directory",
+    "zh": "用户目录选择无效。\\n请重新选择用户目录，并确保从设备存储的根目录进入该目录。"
+  },
+  {
+    "key": "filesystem_permission_lost",
+    "zh": "Azahar 已失去管理此设备文件的权限。这可能会在部分应用或 Android 更新后发生。请在下一个界面中重新授予此权限，以继续使用应用。"
+  },
+  {
+    "key": "lan_permission_lost",
+    "zh": "Azahar 已失去本地网络访问权限。这可能会在部分应用或 Android 更新后发生。请在下一个界面中重新授予此权限，以继续使用应用。"
+  },
+  {
+    "key": "lan_permission_manual",
+    "zh": "请授予 \\\"附近的设备\\\" 权限。"
+  },
+  {
+    "key": "controller_auto_map",
+    "zh": "自动映射控制器"
+  },
+  {
+    "key": "controller_auto_map_description",
+    "zh": "为所有按键和轴应用标准游戏手柄映射"
+  },
+  {
+    "key": "auto_map_prompt",
+    "zh": "请按下控制器上的此按键！"
+  },
+  {
+    "key": "auto_map_image_description",
+    "zh": "3DS 菱形面键布局，A 键高亮显示"
+  },
+  {
+    "key": "controller_clear_all",
+    "zh": "清除所有绑定"
+  },
+  {
+    "key": "controller_clear_all_confirm",
+    "zh": "这将移除当前所有控制器绑定。"
+  },
+  {
+    "key": "controller_reset_all",
+    "zh": "将所有绑定重置为全局绑定"
+  },
+  {
+    "key": "controller_reset_all_confirm",
+    "zh": "这将把所有控制器绑定重置为全局绑定。"
+  },
+  {
+    "key": "controller_hotkeys_description",
+    "zh": "如果已映射 \\\"热键启用\\\" 键，则必须同时按下该键和已映射的热键"
+  },
+  {
+    "key": "controller_hotkey_enable_button",
+    "zh": "热键启用"
+  },
+  {
+    "key": "controller_axis_vertical",
+    "zh": "垂直轴"
+  },
+  {
+    "key": "controller_axis_horizontal",
+    "zh": "水平轴"
+  },
+  {
+    "key": "input_binding_description_vertical_axis",
+    "zh": "请将摇杆向上推。"
+  },
+  {
+    "key": "input_binding_description_horizontal_axis",
+    "zh": "请将摇杆向右推。"
+  },
+  {
+    "key": "button_combo",
+    "zh": "组合键"
+  },
+  {
+    "key": "turbo_toggle_hotkey",
+    "zh": "加速（切换）"
+  },
+  {
+    "key": "turbo_hold_hotkey",
+    "zh": "加速（按住）"
+  },
+  {
+    "key": "swap_left_stick_dpad",
+    "zh": "交换左摇杆和十字方向键"
+  },
+  {
+    "key": "swap_left_stick_dpad_description",
+    "zh": "控制器的十字方向键用于移动方向摇杆，左摇杆用于按下十字方向键。屏幕虚拟按键保持不变。"
+  },
+  {
+    "key": "left_stick_dpad_swapped_toast",
+    "zh": "已交换左摇杆和十字方向键"
+  },
+  {
+    "key": "left_stick_dpad_normal_toast",
+    "zh": "左摇杆和十字方向键已恢复正常"
+  },
+  {
+    "key": "combo_button_settings",
+    "zh": "配置组合键"
+  },
+  {
+    "key": "combo_button_settings_description",
+    "zh": "选择按下组合键时触发的按键。"
+  },
+  {
+    "key": "apply_region_free_patch",
+    "zh": "为已安装的应用打上无区域限制补丁"
+  },
+  {
+    "key": "apply_region_free_patch_desc",
+    "zh": "修改已安装应用的区域，使其不受区域限制，从而始终显示在 HOME 菜单中。"
+  },
+  {
+    "key": "async_fs_operations",
+    "zh": "异步文件系统操作"
+  },
+  {
+    "key": "async_fs_operations_description",
+    "zh": "让模拟的文件系统访问以异步方式执行。可大幅减少文件系统相关的卡顿，但可能略微增加加载时间。"
+  },
+  {
+    "key": "per_app_settings_unsupported",
+    "zh": "不支持按应用设置"
+  },
+  {
+    "key": "per_app_settings_unsupported_description",
+    "zh": "此应用不支持按应用设置，可能是因为它是自制程序。"
+  },
+  {
+    "key": "stand_in_shaders",
+    "zh": "替代着色器"
+  },
+  {
+    "key": "stand_in_shaders_description",
+    "zh": "使用通用着色器绘制仍在等待自身着色器的内容，而不是在数帧内将其略过，从而消除异步着色器编译造成的暂时性图形故障。自动模式仅在 GPU 能以更粗粒度着色这些帧、且不会增加这些帧耗时时使用。开启后会在所有支持该功能的 GPU 上使用，此时这些帧的耗时可能达到数倍。仅限 Vulkan"
+  },
+  {
+    "key": "stand_in_shaders_auto",
+    "zh": "自动"
+  },
+  {
+    "key": "stand_in_shaders_on",
+    "zh": "开启"
+  },
+  {
+    "key": "screen_upscaling",
+    "zh": "画面放大"
+  },
+  {
+    "key": "screen_upscaling_description",
+    "zh": "当内部分辨率低于实际显示尺寸时，决定如何将画面放大到显示尺寸。轻量模式开销最低，其次是三次插值，再次是 SGSR（Snapdragon Game Super Resolution）。选择“无”时则由线性过滤处理。仅限 Vulkan。"
+  },
+  {
+    "key": "screen_upscaling_filter",
+    "zh": "无"
+  },
+  {
+    "key": "screen_upscaling_light",
+    "zh": "轻量"
+  },
+  {
+    "key": "screen_upscaling_cubic",
+    "zh": "三次插值"
+  },
+  {
+    "key": "screen_upscaling_sharpness",
+    "zh": "放大锐度"
+  },
+  {
+    "key": "screen_upscaling_sharpness_value",
+    "zh": "放大锐度：%1$d%%"
+  },
+  {
+    "key": "screen_upscaling_sharpness_description",
+    "zh": "放大算法对画面的锐化程度。低于 100% 时会使画面更柔和。"
+  },
+  {
+    "key": "screen_upscaling_bottom",
+    "zh": "放大下屏幕"
+  },
+  {
+    "key": "screen_upscaling_bottom_description",
+    "zh": "同时放大下屏幕，而不仅仅是上屏幕。"
+  },
+  {
+    "key": "screen_supersampling",
+    "zh": "超采样"
+  },
+  {
+    "key": "screen_supersampling_description",
+    "zh": "当内部分辨率高于显示屏分辨率时，显示屏的每个像素取其覆盖的所有渲染像素的平均值，从而平滑边缘和细节。关闭时，画面仅经滤波降采样到显示屏分辨率。仅限 Vulkan。"
+  },
+  {
+    "key": "output_resolution",
+    "zh": "输出分辨率"
+  },
+  {
+    "key": "output_resolution_description",
+    "zh": "设置绘制时采用显示屏分辨率的比例，再由显示屏放大。对于性能较弱的图形芯片，数值越低运行越快。未使用画面放大时，屏幕的绘制尺寸不会超过游戏自身的像素尺寸，并由显示屏放大。仅限 Vulkan。"
+  },
+  {
+    "key": "output_resolution_value",
+    "zh": "输出分辨率：%1$d%%"
+  },
+  {
+    "key": "post_processing_shader",
+    "zh": "后处理着色器"
+  },
+  {
+    "key": "post_processing_shader_description",
+    "zh": "使用自定义着色器绘制屏幕：即 Azahar 文件夹内 shaders 文件夹中的 .glsl 文件。此设置会取代画面放大。"
+  },
+  {
+    "key": "post_processing_shader_description_presets",
+    "zh": "使用着色器绘制屏幕：可以使用自定义着色器（Azahar 文件夹内 shaders 文件夹中的 .glsl 文件），也可以在启用 Vulkan 且关闭 3D 时，使用可在此处下载的 libretro 着色器包中的 RetroArch 预设（LCD 网格、CRT、色彩、锐化等）。此设置会取代画面放大。"
+  },
+  {
+    "key": "post_processing_shader_none",
+    "zh": "无"
+  },
+  {
+    "key": "shader_folder_retroarch",
+    "zh": "RetroArch"
+  },
+  {
+    "key": "shader_preset_vulkan_only",
+    "zh": "%1$s（仅限 Vulkan）"
+  },
+  {
+    "key": "shader_preset_3d_off_only",
+    "zh": "%1$s（仅关闭 3D 时可用）"
+  },
+  {
+    "key": "shader_pack_download_item",
+    "zh": "下载 RetroArch 着色器…"
+  },
+  {
+    "key": "shader_pack_update_item",
+    "zh": "下载最新的 RetroArch 着色器…"
+  },
+  {
+    "key": "shader_pack_download",
+    "zh": "下载 RetroArch 着色器"
+  },
+  {
+    "key": "shader_pack_download_first",
+    "zh": "RetroArch 预设来自 libretro 的着色器包，会下载到应用自身的文件夹中（约 55 MB，解压后 85 MB）。现在下载吗？"
+  },
+  {
+    "key": "shader_pack_update_confirm",
+    "zh": "将下载 libretro 最新的着色器包（约 55 MB），并替换当前的着色器包。现在下载吗？"
+  },
+  {
+    "key": "shader_pack_download_button",
+    "zh": "下载"
+  },
+  {
+    "key": "shader_pack_downloading",
+    "zh": "正在下载 RetroArch 着色器"
+  },
+  {
+    "key": "shader_pack_connecting",
+    "zh": "正在连接…"
+  },
+  {
+    "key": "shader_pack_unpacking",
+    "zh": "正在解压…"
+  },
+  {
+    "key": "shader_pack_download_failed",
+    "zh": "无法下载着色器"
+  },
+  {
+    "key": "use_integer_scaling",
+    "zh": "整数缩放"
+  },
+  {
+    "key": "use_integer_scaling_description",
+    "zh": "使用原始 3DS 屏幕尺寸的整数倍放大屏幕。对于包含两种不同屏幕尺寸的布局，将按较大屏幕进行整数缩放。"
+  },
+  {
+    "key": "simulate_3ds_gpu_timings",
+    "zh": "模拟 3DS GPU 时序"
+  },
+  {
+    "key": "simulate_3ds_gpu_timings_description",
+    "zh": "根据真实硬件的测量结果延迟 GPU 完成事件，使游戏获得更接近实机的 GPU 耗时测量结果。有助于稳定动态帧率的游戏。在少数情况下，关闭此功能可提升性能，但会牺牲稳定性。"
+  },
+  {
+    "key": "mods",
+    "zh": "模组"
+  },
+  {
+    "key": "mod_badge_60_desc",
+    "zh": "有可用的 60 FPS 模组"
+  },
+  {
+    "key": "mod_badge_120_desc",
+    "zh": "有可用的 120 FPS 模组"
+  },
+  {
+    "key": "mods_builtin_section",
+    "zh": "内置模组"
+  },
+  {
+    "key": "mods_external_section",
+    "zh": "外部模组"
+  },
+  {
+    "key": "mods_add_folder",
+    "zh": "添加文件夹"
+  },
+  {
+    "key": "mods_none",
+    "zh": "此游戏没有内置模组。"
+  },
+  {
+    "key": "mods_external_none",
+    "zh": "尚未添加外部模组。点击“添加文件夹”以导入包含 code.ips、code.bps、exheader.bin、exefs/ 或 romfs/ 等文件的模组文件夹。"
+  },
+  {
+    "key": "mods_external_legacy_hint",
+    "zh": "注意：在 load/mods/%1$s/ 中也直接发现了未受管理的模组文件，这些文件仍将保持启用。"
+  },
+  {
+    "key": "mods_external_added",
+    "zh": "已添加 %1$s"
+  },
+  {
+    "key": "mods_external_open_failed",
+    "zh": "无法打开所选文件夹。"
+  },
+  {
+    "key": "mods_external_no_files",
+    "zh": "此文件夹中未找到模组文件。请选择包含 code.ips、code.bps、exheader.bin、exefs/ 或 romfs/ 的文件夹。"
+  },
+  {
+    "key": "mods_external_storage_error",
+    "zh": "无法访问 Azahar 模组文件夹。"
+  },
+  {
+    "key": "mods_external_copy_failed",
+    "zh": "复制模组文件失败。"
+  },
+  {
+    "key": "mods_delete_title",
+    "zh": "移除外部模组？"
+  },
+  {
+    "key": "mods_delete_message",
+    "zh": "从 Azahar 中移除 \\\"%1$s\\\"？原文件夹不会被删除。"
+  },
+  {
+    "key": "mods_delete_confirm",
+    "zh": "移除"
+  },
+  {
+    "key": "mods_delete_content_desc",
+    "zh": "移除 %1$s"
+  },
+  {
+    "key": "mods_part_code_ips",
+    "zh": "代码补丁（IPS）"
+  },
+  {
+    "key": "mods_part_code_bps",
+    "zh": "代码补丁（BPS）"
+  },
+  {
+    "key": "mods_part_code_bin",
+    "zh": "代码二进制文件"
+  },
+  {
+    "key": "mods_part_exheader",
+    "zh": "ExHeader"
+  },
+  {
+    "key": "mods_part_romfs_bin",
+    "zh": "RomFS 镜像"
+  },
+  {
+    "key": "mods_part_romfs_files",
+    "zh": "RomFS（%1$d 个文件）"
+  },
+  {
+    "key": "mods_part_other",
+    "zh": "模组文件"
+  },
+  {
+    "key": "mods_conflict_title",
+    "zh": "检测到模组冲突"
+  },
+  {
+    "key": "mods_conflict_message",
+    "zh": "启用 \\\"%1$s\\\" 可能与已启用的模组冲突：\\n\\n%2$s"
+  },
+  {
+    "key": "mods_conflict_enable_anyway",
+    "zh": "仍然启用"
+  },
+  {
+    "key": "mods_conflict_keep_disabled",
+    "zh": "保持禁用"
+  },
+  {
+    "key": "mods_conflict_exheader",
+    "zh": "两个模组都包含 exheader.bin，只能加载其中一个。"
+  },
+  {
+    "key": "mods_conflict_code_overlap",
+    "zh": "两个模组都会修补游戏代码的重叠部分。"
+  },
+  {
+    "key": "mods_conflict_code_binary",
+    "zh": "两个模组都会修改游戏可执行文件（code.bps / code.bin），无法安全合并。"
+  },
+  {
+    "key": "mods_conflict_romfs_bin",
+    "zh": "两个模组都会替换整个 RomFS（romfs.bin），只能加载其中一个。"
+  },
+  {
+    "key": "mods_conflict_romfs_bin_layered",
+    "zh": "完整的 romfs.bin 会覆盖另一个模组的 LayeredFS（romfs/）文件。"
+  },
+  {
+    "key": "mods_conflict_romfs_files",
+    "zh": "两个模组修改了 %1$d 个相同的 RomFS 文件（例如 %2$s）。"
+  },
+  {
+    "key": "mods_conflict_builtin_exheader",
+    "zh": "%1$s 不支持此模组的 exheader.bin，启动时该内置模组将被跳过。"
+  },
+  {
+    "key": "mods_conflict_builtin_code_binary",
+    "zh": "此模组会替换游戏可执行文件或对其应用 BPS 补丁，可能导致 %1$s 无法正常工作。"
+  },
+  {
+    "key": "mods_for_version",
+    "zh": "适用于 %1$s。"
+  },
+  {
+    "key": "mods_needs_120hz",
+    "zh": "需要刷新率为 120 Hz 的屏幕。"
+  },
+  {
+    "key": "mods_credit",
+    "zh": "致谢：%1$s"
+  },
+  {
+    "key": "use_skip_duplicate_frames",
+    "zh": "跳过显示重复帧"
+  },
+  {
+    "key": "use_skip_duplicate_frames_description",
+    "zh": "跳过显示重复帧。还可让外部帧生成工具与 30 FPS 游戏正常工作。"
+  },
+  {
+    "key": "use_limit_frames_ahead_of_gpu",
+    "zh": "限制领先 GPU 的帧数"
+  },
+  {
+    "key": "use_limit_frames_ahead_of_gpu_description",
+    "zh": "限制模拟线程可以领先 GPU 的帧数。启用后可降低输入延迟，但可能降低性能。"
+  },
+  {
+    "key": "latency_and_run_ahead",
+    "zh": "延迟与提前运行"
+  },
+  {
+    "key": "latency_mode",
+    "zh": "延迟模式"
+  },
+  {
+    "key": "latency_mode_description",
+    "zh": "在输入延迟与卡顿容忍度之间取得平衡。低延迟模式会在所有屏幕上使用自动帧延迟；超低延迟模式在 120 Hz 及以上屏幕（Android 13 及以上）上以 60 Hz 绕过 Android 显示队列，不支持时会自动回退。"
+  },
+  {
+    "key": "latency_mode_standard",
+    "zh": "标准"
+  },
+  {
+    "key": "latency_mode_low_latency",
+    "zh": "低延迟（自动帧延迟）"
+  },
+  {
+    "key": "latency_mode_direct_front_buffer",
+    "zh": "超低延迟（直接前缓冲区，实验性）"
+  },
+  {
+    "key": "latency_mode_low_short",
+    "zh": "低"
+  },
+  {
+    "key": "latency_mode_ultra_short",
+    "zh": "超低"
+  },
+  {
+    "key": "run_ahead_short",
+    "zh": "提前运行"
+  },
+  {
+    "key": "run_ahead_frames",
+    "zh": "提前运行（实验性）"
+  },
+  {
+    "key": "run_ahead_frames_description",
+    "zh": "以推测方式将模拟提前 1–2 帧，仅在输入变化时回滚，从而降低游戏内部的输入延迟。请将其设置为不超过游戏内部延迟的帧数（通常为 1–2 帧），以免画面回退。独立于延迟模式；当 CPU 余量不足或启用 60/120 FPS 模组时会自动停用。"
+  },
+  {
+    "key": "run_ahead_frames_off",
+    "zh": "关闭"
+  },
+  {
+    "key": "run_ahead_frames_1",
+    "zh": "1 帧"
+  },
+  {
+    "key": "run_ahead_frames_2",
+    "zh": "2 帧"
+  },
+  {
+    "key": "dynamic_resolution",
+    "zh": "动态分辨率"
+  },
+  {
+    "key": "dynamic_resolution_description",
+    "zh": "当 GPU 无法跟上游戏时降低内部分辨率（最多降至原来的一半），在能够跟上时再提高。每次更改时画面都会短暂停顿。仅限 Vulkan。"
+  },
+  {
+    "key": "bottom_resolution",
+    "zh": "下屏幕分辨率"
+  },
+  {
+    "key": "bottom_resolution_description",
+    "zh": "为下屏幕使用独立的分辨率进行渲染。在下屏幕显示尺寸较小的情况下（例如在副屏上以 4 倍显示时），采用低于上屏幕的分辨率可节省 GPU 时间。仅限 Vulkan。"
+  },
+  {
+    "key": "bottom_resolution_same_as_top",
+    "zh": "与上屏幕相同"
+  },
+  {
+    "key": "bottom_resolution_1x",
+    "zh": "原生（320x240）"
+  },
+  {
+    "key": "render3d_description",
+    "zh": "选择用于 3D 渲染的立体 3D 模式。并排屏幕模式在现代使用场景中最常见。立体图形和交错模式始终应用于所有已连接的显示屏。"
+  },
+  {
+    "key": "swap_eyes_3d",
+    "zh": "交换左右眼"
+  },
+  {
+    "key": "swap_eyes_3d_description",
+    "zh": "交换左右眼在左右两侧的显示位置。与并排屏幕模式结合后，可通过交叉视线观看 3D 画面！"
+  },
+  {
+    "key": "render_3d_which_display",
+    "zh": "渲染立体 3D"
+  },
+  {
+    "key": "render_3d_which_display_description",
+    "zh": "是否启用立体 3D 以及在哪块显示屏上启用。仅在连接多块显示屏时，单个显示屏选项才有意义。"
+  },
+  {
+    "key": "render_3d_which_display_both",
+    "zh": "开启（所有显示屏）"
+  },
+  {
+    "key": "render_3d_which_display_primary",
+    "zh": "开启（仅主显示屏）"
+  },
+  {
+    "key": "render_3d_which_display_secondary",
+    "zh": "开启（仅副显示屏）"
+  },
+  {
+    "key": "simulate_headphones_plugged",
+    "zh": "模拟已插入耳机"
+  },
+  {
+    "key": "simulate_headphones_plugged_description",
+    "zh": "用于模拟 3DS 系统检测到耳机已插入的状态。"
+  },
+  {
+    "key": "use_native_execution",
+    "zh": "原生代码执行"
+  },
+  {
+    "key": "use_native_execution_description",
+    "zh": "当设备处理器核心支持运行 32 位 ARM 代码时，直接在其上运行游戏代码；JIT 仅负责无法以这种方式运行的代码。需要启用 CPU JIT。需要重启。"
+  },
+  {
+    "key": "use_fastinterp",
+    "zh": "使用快速解释器"
+  },
+  {
+    "key": "use_fastinterp_description",
+    "zh": "禁用 CPU JIT 时，使用快速解释器代替旧版解释器。需要重启。"
+  },
+  {
+    "key": "game_card_read_timing",
+    "zh": "游戏卡带读取时序"
+  },
+  {
+    "key": "game_card_read_timing_description",
+    "zh": "以与真实游戏卡带相同的速度缓慢读取游戏数据。加载耗时将增加数倍。可修复因加载依赖该时序而出现问题的游戏，例如《Ridge Racer 3D》中的菜单故障。"
+  },
+  {
+    "key": "toggle_unique_data_console_type",
+    "zh": "切换独有数据的掌机类型"
+  },
+  {
+    "key": "toggle_unique_data_console_type_desc",
+    "zh": "切换独有数据的掌机类型（老 3DS ↔ 新 3DS），以便在系统设置中下载另一种系统固件。"
+  },
+  {
+    "key": "layouts_to_cycle",
+    "zh": "要循环切换的布局"
+  },
+  {
+    "key": "layouts_to_cycle_description",
+    "zh": "使用“循环切换布局”热键时会循环切换哪些布局"
+  },
+  {
+    "key": "reset_all_settings",
+    "zh": "重置所有设置"
+  },
+  {
+    "key": "reset_all_settings_description",
+    "zh": "所有设置都将重置为默认配置，包括所有按应用设置。此操作无法撤销。"
+  },
+  {
+    "key": "reset_settings_to_global",
+    "zh": "重置按应用设置"
+  },
+  {
+    "key": "reset_settings_to_global_description",
+    "zh": "此应用的所有自定义设置都将重置为全局值。此操作无法撤销。"
+  },
+  {
+    "key": "reset_setting_global_confirmation",
+    "zh": "要将此自定义设置重置为全局值吗？"
+  },
+  {
+    "key": "setting_disabled_description_incompatible_setting",
+    "zh": "由于另一项设置的值不符合要求，此设置目前已被禁用。"
+  },
+  {
+    "key": "setting_disabled_description_angle",
+    "zh": "由于设备正在使用 ANGLE 实现 OpenGL，而 ANGLE 目前与 Azahar 不兼容，因此无法更改渲染器。将改用 Vulkan。"
+  },
+  {
+    "key": "refresh",
+    "zh": "刷新"
+  },
+  {
+    "key": "loader_error_generic_title",
+    "zh": "加载应用时出错"
+  },
+  {
+    "key": "loader_error_invalid_format",
+    "zh": "无效的应用格式"
+  },
+  {
+    "key": "loader_error_invalid_format_description",
+    "zh": "不支持此应用文件格式。<br>请确保使用以下兼容文件格式之一：<ul><li>卡带镜像：<b>.cci/.zcci/.bcci/.3ds</b></li><li>可安装归档文件：<b>.cia/.zcia/.bcia</b></li><li>自制程序：<b>.3dsx/.z3dsx</b></li><li>NCCH 容器：<b>.cxi/.zcxi/.bcxi/.app</b></li><li>ELF 文件：<b>.elf/.axf</b></li></ul>"
+  },
+  {
+    "key": "loader_error_invalid_system_mode",
+    "zh": "无效的系统模式"
+  },
+  {
+    "key": "loader_error_invalid_system_mode_description",
+    "zh": "未启用 New 3DS 模式时，无法加载 New 3DS 独占应用。"
+  },
+  {
+    "key": "loader_error_applying_patches",
+    "zh": "应用补丁时出错"
+  },
+  {
+    "key": "loader_error_applying_patches_description",
+    "zh": "在给应用打补丁时发生了一般性错误。请查看日志了解详情。"
+  },
+  {
+    "key": "loader_error_patch_wrong_application",
+    "zh": "由于补丁是为其他应用设计的，无法应用。请确保所用补丁对应正确的应用、区域和版本。"
+  },
+  {
+    "key": "loader_error_encrypted_description",
+    "zh": "Azahar 不支持加密应用。有关更多信息，请阅读我们的<a href=\"https://azahar-emu.org/blog/game-loading-changes/\">博客文章</a>。"
+  },
+  {
+    "key": "invalid_rom",
+    "zh": "无效 ROM"
+  },
+  {
+    "key": "loader_error_generic",
+    "zh": "加载 ROM 时出错：\\\"%s (%d)\\\""
+  },
+  {
+    "key": "core_error_success",
+    "zh": "成功"
+  },
+  {
+    "key": "core_error_not_initialized",
+    "zh": "未初始化"
+  },
+  {
+    "key": "core_error_get_loader",
+    "zh": "未找到该文件的加载器，文件类型不兼容"
+  },
+  {
+    "key": "core_error_system_mode",
+    "zh": "解析文件失败"
+  },
+  {
+    "key": "core_error_loader",
+    "zh": "一般加载器错误"
+  },
+  {
+    "key": "core_error_loader_encrypted",
+    "zh": "加密文件"
+  },
+  {
+    "key": "core_error_loader_invalid_format",
+    "zh": "文件已损坏"
+  },
+  {
+    "key": "core_error_loader_gba_title",
+    "zh": "文件是 GBA 游戏"
+  },
+  {
+    "key": "core_error_loader_error_patches",
+    "zh": "应用补丁时出错"
+  },
+  {
+    "key": "core_error_loader_patches_invalid_title",
+    "zh": "补丁用于其他应用"
+  },
+  {
+    "key": "core_error_system_files",
+    "zh": "缺少系统文件"
+  },
+  {
+    "key": "core_error_savestate",
+    "zh": "即时存档失败"
+  },
+  {
+    "key": "core_error_artic_disconnected",
+    "zh": "Artic Base 已断开连接"
+  },
+  {
+    "key": "core_error_n3ds_application",
+    "zh": "文件是 New 3DS 应用"
+  },
+  {
+    "key": "core_error_core_exception_raised",
+    "zh": "核心抛出异常"
+  },
+  {
+    "key": "core_error_savestate_build_mismatch",
+    "zh": "即时存档版本不匹配"
+  },
+  {
+    "key": "core_error_shutdown_requested",
+    "zh": "已请求关闭"
+  },
+  {
+    "key": "core_error_unknown",
+    "zh": "未知错误"
+  },
+  {
+    "key": "core_error_shader_cache_crash",
+    "zh": "着色器缓存崩溃"
+  },
+  {
+    "key": "no_savestates",
+    "zh": "未找到即时存档"
+  },
+  {
+    "key": "emulation_occupied_state_slot_warning",
+    "zh": "⚠ 插槽 %1$d - %2$tF %2$tR"
+  },
+  {
+    "key": "wide_top_screen",
+    "zh": "16:9 上屏幕"
+  },
+  {
+    "key": "wide_top_screen_description",
+    "zh": "无论显示在哪块显示屏上，上屏幕都以 16:9 显示；游戏允许时，两侧会显示更多场景。下屏幕保持原有形状。仅限 Vulkan。"
+  },
+  {
+    "key": "emulation_secondary_display_enable",
+    "zh": "启用副显示屏"
+  },
+  {
+    "key": "emulation_secondary_display_enable_description",
+    "zh": "关闭后，Azahar 将让 Android 管理已连接的显示屏。启用后，如果连接了多块显示屏，可以在模拟快捷菜单中选择 Azahar 使用的显示屏。"
+  },
+  {
+    "key": "emulation_switch_secondary_layout",
+    "zh": "副显示屏布局"
+  },
+  {
+    "key": "emulation_secondary_display_management",
+    "zh": "副显示屏"
+  },
+  {
+    "key": "emulation_select_secondary_display",
+    "zh": "选择显示屏"
+  },
+  {
+    "key": "emulation_secondary_display_opposite",
+    "zh": "对侧屏幕"
+  },
+  {
+    "key": "application_settings",
+    "zh": "按应用设置"
+  },
+  {
+    "key": "global_settings",
+    "zh": "全局设置"
+  },
+  {
+    "key": "use_global",
+    "zh": "已自定义：长按重置为全局设置"
+  },
+  {
+    "key": "editing_global_when_customized",
+    "zh": "注意：此项已启用自定义设置，但您正在编辑全局设置。"
+  },
+  {
+    "key": "savestate_risk_dialog_title",
+    "zh": "即时存档可能不兼容"
+  },
+  {
+    "key": "savestate_risk_dialog_message",
+    "zh": "此即时存档可能导致不稳定或崩溃：\\n\\n%1$s\\n\\n如果可能，请改用游戏内存档。仍要自行承担风险加载吗？"
+  },
+  {
+    "key": "savestate_risk_default_reason",
+    "zh": "此即时存档是在不同的构建版本或配置下创建的。"
+  },
+  {
+    "key": "savestate_load_anyway",
+    "zh": "仍然加载"
+  },
+  {
+    "key": "savestate_error_message",
+    "zh": "无法创建或恢复即时存档。<br/><br/>%1$s"
+  },
+  {
+    "key": "savestate_unrecoverable_message",
+    "zh": "无法恢复即时存档，游戏无法从此处继续。请重新启动游戏以继续游玩。<br/><br/>%1$s"
+  },
+  {
+    "key": "invalid_system_mode",
+    "zh": "无效的系统模式"
+  },
+  {
+    "key": "invalid_system_mode_message",
+    "zh": "未启用 New 3DS 模式时，无法加载 New 3DS 独占应用。"
+  },
+  {
+    "key": "shader_cache_crash",
+    "zh": "着色器缓存崩溃"
+  },
+  {
+    "key": "shader_cache_crash_message",
+    "zh": "Azahar 上次为当前应用构建着色器缓存时意外关闭。图形驱动可能在某个已缓存的着色器上崩溃，继续操作可能再次崩溃。<br/><br/>要重置着色器缓存，请长按应用列表中的该应用，然后点按 <b>删除着色器缓存</b>。"
+  },
+  {
+    "key": "savestate_build_mismatch_message",
+    "zh": "无法加载即时存档，因为它是在其他 Azahar 版本上创建的：<br/><b>Azahar %1$s</b>。<br/><br/>请阅读我们的博客文章<a href=\"https://azahar-emu.org/blog/understanding-save-states/\">了解即时存档</a>，以获取更多信息。<br/><br/>要恢复进度，请降级到 <b>Azahar %1$s</b>，加载此即时存档，并使用应用内置的存档功能。"
+  },
+  {
+    "key": "building_shaders",
+    "zh": "正在构建 %s"
+  },
+  {
+    "key": "delete_shader_cache",
+    "zh": "删除着色器缓存"
+  },
+  {
+    "key": "delete_cache_select_backend",
+    "zh": "选择要删除哪个图形 API 的着色器缓存"
+  },
+  {
+    "key": "deleting_shader_cache",
+    "zh": "正在删除当前应用的着色器缓存，请稍候…"
+  },
+  {
+    "key": "shader_cache_deleted",
+    "zh": "已删除着色器缓存"
+  },
+  {
+    "key": "game_context_region",
+    "zh": "区域："
+  },
+  {
+    "key": "game_context_playtime",
+    "zh": "游玩时间："
+  },
+  {
+    "key": "game_context_insert",
+    "zh": "插入卡带"
+  },
+  {
+    "key": "game_context_eject",
+    "zh": "弹出卡带"
+  },
+  {
+    "key": "hitch_overlay_show",
+    "zh": "显示卡顿覆盖层"
+  },
+  {
+    "key": "side_by_side_full",
+    "zh": "并排屏幕（全宽）"
+  },
+  {
+    "key": "anime4k",
+    "zh": "Anime4K（仅限 OpenGL）"
+  },
+  {
+    "key": "incompatible_texture_filter",
+    "zh": "纹理滤镜不兼容"
+  },
+  {
+    "key": "incompatible_texture_filter_description",
+    "zh": "所选纹理滤镜（Anime4K）与 Vulkan 渲染器不兼容。\\n纹理滤镜将设置为“无”。"
+  },
+  {
+    "key": "north_america",
+    "zh": "北美"
+  },
+  {
+    "key": "europe",
+    "zh": "欧洲"
+  },
+  {
+    "key": "korea",
+    "zh": "韩国"
+  },
+  {
+    "key": "region_free",
+    "zh": "无区域限制"
+  },
+  {
+    "key": "invalid_region",
+    "zh": "无效区域"
+  },
+  {
+    "key": "region_get_error",
+    "zh": "错误，请反馈"
+  },
+  {
+    "key": "emulation_occupied_quicksave_slot_warning",
+    "zh": "⚠ 快速保存 - %1$tF %1$tR"
+  },
+  {
+    "key": "compress",
+    "zh": "压缩"
+  },
+  {
+    "key": "compressing",
+    "zh": "正在压缩…"
+  },
+  {
+    "key": "decompress",
+    "zh": "解压"
+  },
+  {
+    "key": "decompressing",
+    "zh": "正在解压…"
+  },
+  {
+    "key": "compress_success",
+    "zh": "压缩成功完成。"
+  },
+  {
+    "key": "compress_unsupported",
+    "zh": "此文件不支持压缩。"
+  },
+  {
+    "key": "compress_already",
+    "zh": "文件已经压缩。"
+  },
+  {
+    "key": "compress_failed",
+    "zh": "压缩失败。"
+  },
+  {
+    "key": "decompress_success",
+    "zh": "解压成功完成。"
+  },
+  {
+    "key": "decompress_unsupported",
+    "zh": "此文件不支持解压。"
+  },
+  {
+    "key": "decompress_not_compressed",
+    "zh": "文件尚未压缩。"
+  },
+  {
+    "key": "decompress_failed",
+    "zh": "解压失败。"
+  },
+  {
+    "key": "compress_decompress_installed_app",
+    "zh": "已安装的应用无法压缩或解压。"
+  },
+  {
+    "key": "multiplayer",
+    "zh": "多人游戏"
+  },
+  {
+    "key": "multiplayer_description",
+    "zh": "创建自己的游戏房间或加入现有房间，与其他玩家一起游玩"
+  },
+  {
+    "key": "multiplayer_room_title",
+    "zh": "房间：%1$s"
+  },
+  {
+    "key": "multiplayer_console_id",
+    "zh": "设备 ID：%1$s"
+  },
+  {
+    "key": "multiplayer_create_room",
+    "zh": "创建"
+  },
+  {
+    "key": "multiplayer_join_room",
+    "zh": "加入"
+  },
+  {
+    "key": "multiplayer_public_room",
+    "zh": "浏览公共房间"
+  },
+  {
+    "key": "multiplayer_username",
+    "zh": "用户名"
+  },
+  {
+    "key": "multiplayer_ip_address",
+    "zh": "IP 地址"
+  },
+  {
+    "key": "multiplayer_ip_port",
+    "zh": "端口"
+  },
+  {
+    "key": "multiplayer_create_room_success",
+    "zh": "房间创建成功！"
+  },
+  {
+    "key": "multiplayer_join_room_success",
+    "zh": "成功加入房间！"
+  },
+  {
+    "key": "multiplayer_create_room_failed",
+    "zh": "创建房间失败！"
+  },
+  {
+    "key": "multiplayer_join_room_failed",
+    "zh": "加入房间失败！"
+  },
+  {
+    "key": "multiplayer_input_invalid",
+    "zh": "地址无效或名称过短！"
+  },
+  {
+    "key": "multiplayer_port_invalid",
+    "zh": "端口无效！"
+  },
+  {
+    "key": "multiplayer_exit_room",
+    "zh": "退出房间"
+  },
+  {
+    "key": "multiplayer_network_error",
+    "zh": "网络错误"
+  },
+  {
+    "key": "multiplayer_lost_connection",
+    "zh": "连接已断开"
+  },
+  {
+    "key": "multiplayer_name_collision",
+    "zh": "名称冲突"
+  },
+  {
+    "key": "multiplayer_mac_collision",
+    "zh": "MAC 冲突"
+  },
+  {
+    "key": "multiplayer_console_id_collision",
+    "zh": "设备 ID 冲突"
+  },
+  {
+    "key": "multiplayer_wrong_version",
+    "zh": "版本不匹配"
+  },
+  {
+    "key": "multiplayer_wrong_password",
+    "zh": "密码错误"
+  },
+  {
+    "key": "multiplayer_could_not_connect",
+    "zh": "无法连接"
+  },
+  {
+    "key": "multiplayer_room_is_full",
+    "zh": "房间已满"
+  },
+  {
+    "key": "multiplayer_host_banned",
+    "zh": "已被房主封禁"
+  },
+  {
+    "key": "multiplayer_permission_denied",
+    "zh": "没有权限"
+  },
+  {
+    "key": "multiplayer_no_such_user",
+    "zh": "用户不存在"
+  },
+  {
+    "key": "multiplayer_already_in_room",
+    "zh": "已在房间中"
+  },
+  {
+    "key": "multiplayer_create_room_error",
+    "zh": "创建房间出错"
+  },
+  {
+    "key": "multiplayer_host_kicked",
+    "zh": "已被房主踢出"
+  },
+  {
+    "key": "multiplayer_unknown_error",
+    "zh": "未知错误"
+  },
+  {
+    "key": "multiplayer_room_uninitialized",
+    "zh": "房间未初始化"
+  },
+  {
+    "key": "multiplayer_room_idle",
+    "zh": "房间空闲"
+  },
+  {
+    "key": "multiplayer_room_joining",
+    "zh": "正在加入房间"
+  },
+  {
+    "key": "multiplayer_room_joined",
+    "zh": "已加入房间"
+  },
+  {
+    "key": "multiplayer_room_moderator",
+    "zh": "房间管理员"
+  },
+  {
+    "key": "multiplayer_member_join",
+    "zh": "%1$s 已加入"
+  },
+  {
+    "key": "multiplayer_member_leave",
+    "zh": "%1$s 已离开"
+  },
+  {
+    "key": "multiplayer_member_kicked",
+    "zh": "%1$s 已被踢出"
+  },
+  {
+    "key": "multiplayer_member_banned",
+    "zh": "%1$s 已被封禁"
+  },
+  {
+    "key": "multiplayer_address_unbanned",
+    "zh": "地址已解除封禁"
+  },
+  {
+    "key": "multiplayer_kick_member",
+    "zh": "踢出"
+  },
+  {
+    "key": "multiplayer_chat_input_hint",
+    "zh": "发送消息……"
+  },
+  {
+    "key": "multiplayer_password",
+    "zh": "密码"
+  },
+  {
+    "key": "original_button_text",
+    "zh": "加入"
+  },
+  {
+    "key": "disabled_button_text",
+    "zh": "正在加入…"
+  },
+  {
+    "key": "multiplayer_room_name",
+    "zh": "房间名称"
+  },
+  {
+    "key": "multiplayer_room_name_invalid",
+    "zh": "房间名称必须为 3 到 20 个字符"
+  },
+  {
+    "key": "multiplayer_max_players",
+    "zh": "最大玩家数（16）"
+  },
+  {
+    "key": "multiplayer_max_players_value",
+    "zh": "最大玩家数：%d"
+  },
+  {
+    "key": "multiplayer_chat",
+    "zh": "聊天"
+  },
+  {
+    "key": "multiplayer_more_options",
+    "zh": "更多选项"
+  },
+  {
+    "key": "multiplayer_ip_copied",
+    "zh": "IP 地址已复制到剪贴板"
+  },
+  {
+    "key": "multiplayer_server_address",
+    "zh": "服务器地址"
+  },
+  {
+    "key": "chat",
+    "zh": "聊天"
+  },
+  {
+    "key": "type_message",
+    "zh": "输入消息……"
+  },
+  {
+    "key": "send",
+    "zh": "发送"
+  },
+  {
+    "key": "send_message",
+    "zh": "发送消息"
+  },
+  {
+    "key": "multiplayer_moderation",
+    "zh": "房间管理"
+  },
+  {
+    "key": "multiplayer_moderation_title",
+    "zh": "封禁列表"
+  },
+  {
+    "key": "multiplayer_no_bans",
+    "zh": "没有已封禁的用户"
+  },
+  {
+    "key": "multiplayer_unban_title",
+    "zh": "解除用户封禁"
+  },
+  {
+    "key": "multiplayer_unban",
+    "zh": "解除封禁"
+  },
+  {
+    "key": "multiplayer_unban_message",
+    "zh": "确定要解除对 %1$s 的封禁吗？"
+  },
+  {
+    "key": "multiplayer_ban",
+    "zh": "封禁用户"
+  },
+  {
+    "key": "multiplayer_room_browser",
+    "zh": "公共房间"
+  },
+  {
+    "key": "multiplayer_no_rooms_found",
+    "zh": "未找到公共房间"
+  },
+  {
+    "key": "multiplayer_password_required",
+    "zh": "需要密码"
+  },
+  {
+    "key": "multiplayer_game",
+    "zh": "游戏"
+  },
+  {
+    "key": "multiplayer_no_game_info",
+    "zh": "任意游戏"
+  },
+  {
+    "key": "multiplayer_password_protected",
+    "zh": "受密码保护的房间"
+  },
+  {
+    "key": "multiplayer_hide_full_rooms",
+    "zh": "隐藏已满房间"
+  },
+  {
+    "key": "multiplayer_hide_empty_rooms",
+    "zh": "隐藏空房间"
+  },
+  {
+    "key": "multiplayer_tap_refresh_to_check_again",
+    "zh": "点按刷新以再次检查"
+  },
+  {
+    "key": "multiplayer_search_public_lobbies",
+    "zh": "搜索公共房间…"
+  },
+  {
+    "key": "multiplayer_game_name",
+    "zh": "首选游戏"
+  },
+  {
+    "key": "prefered_game_name",
+    "zh": "首选游戏"
+  },
+  {
+    "key": "multiplayer_no_game",
+    "zh": "未找到游戏"
+  },
+  {
+    "key": "no_preference",
+    "zh": "无偏好"
+  },
+  {
+    "key": "update_available",
+    "zh": "有可用更新"
+  },
+  {
+    "key": "update_available_description",
+    "zh": "Azahar 有更新版本可用（版本 %1$s）。\\n要下载吗？"
+  },
+  {
+    "key": "check_for_updates",
+    "zh": "检查更新"
+  },
+  {
+    "key": "check_for_updates_description",
+    "zh": "有可用更新时在应用内显示通知。"
+  },
+  {
+    "key": "update_check_channel",
+    "zh": "更新通道"
+  },
+  {
+    "key": "update_check_channel_description",
+    "zh": "检查更新时使用的更新通道。"
+  },
+  {
+    "key": "update_check_channel_stable",
+    "zh": "稳定版"
+  },
+  {
+    "key": "update_check_channel_prerelease",
+    "zh": "预发布版"
+  },
+  {
+    "key": "update_home_description",
+    "zh": "在 GitHub 上查找新版本并安装。"
+  },
+  {
+    "key": "update_checking",
+    "zh": "正在检查更新…"
+  },
+  {
+    "key": "update_title",
+    "zh": "%1$s %2$s 现已可用"
+  },
+  {
+    "key": "update_title_candidate",
+    "zh": "%1$s %2$s（候选版本）现已可用"
+  },
+  {
+    "key": "update_installed",
+    "zh": "当前安装的是 %1$s %2$s。"
+  },
+  {
+    "key": "update_candidate_label",
+    "zh": "候选版本：正式发布前用于测试的构建版本。"
+  },
+  {
+    "key": "update_candidate_warning_title",
+    "zh": "要安装候选版本吗？"
+  },
+  {
+    "key": "update_candidate_warning",
+    "zh": "%1$s %2$s 是候选版本：即正式发布前用于测试的构建版本。它可能存在正式版本中没有的缺陷。"
+  },
+  {
+    "key": "update_candidate_install",
+    "zh": "仍然安装"
+  },
+  {
+    "key": "update_no_notes",
+    "zh": "没有发行说明。"
+  },
+  {
+    "key": "update_download",
+    "zh": "下载并安装"
+  },
+  {
+    "key": "update_later",
+    "zh": "稍后"
+  },
+  {
+    "key": "update_retry",
+    "zh": "重试"
+  },
+  {
+    "key": "update_downloading",
+    "zh": "正在下载…"
+  },
+  {
+    "key": "update_downloading_size",
+    "zh": "正在下载… %1$d%%（%2$s / %3$s）"
+  },
+  {
+    "key": "update_download_failed",
+    "zh": "无法下载更新：%1$s"
+  },
+  {
+    "key": "update_install_failed",
+    "zh": "无法安装更新：%1$s"
+  },
+  {
+    "key": "update_none",
+    "zh": "%1$s %2$s 已是最新版本。"
+  },
+  {
+    "key": "update_check_failed",
+    "zh": "无法检查更新：%1$s"
+  },
+  {
+    "key": "update_error_other_file",
+    "zh": "下载的文件与发行版本列出的文件不一致"
+  },
+  {
+    "key": "update_error_not_an_app",
+    "zh": "下载的文件不是应用"
+  },
+  {
+    "key": "update_error_other_app",
+    "zh": "下载的是 %1$s，而非此应用"
+  },
+  {
+    "key": "update_error_other_key",
+    "zh": "下载内容未使用此应用的密钥签名"
+  },
+  {
+    "key": "update_error_not_newer",
+    "zh": "下载的版本不比当前应用新"
+  }
+]
