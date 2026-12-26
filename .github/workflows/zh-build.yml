@@ -1,0 +1,210 @@
+name: zh-CN build
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 18:00 UTC = 02:00 Asia/Shanghai
+    - cron: '0 18 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zh-cn-build
+  cancel-in-progress: false
+
+jobs:
+  android-vanilla:
+    runs-on: ubuntu-latest
+    env:
+      CCACHE_DIR: ${{ github.workspace }}/.ccache
+      CCACHE_COMPILERCHECK: content
+      CCACHE_SLOPPINESS: time_macros
+      OS: android
+      TARGET: vanilla
+    steps:
+      - name: Checkout zh_ch
+        uses: actions/checkout@v6
+        with:
+          ref: zh_ch
+          fetch-depth: 0
+          submodules: recursive
+
+      - name: Configure git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Fetch upstream experimental
+        id: fetch
+        shell: bash
+        run: |
+          git remote remove upstream 2>/dev/null || true
+          git remote add upstream https://github.com/rfandango/azahar-rf.git
+          git fetch upstream experimental:refs/remotes/upstream/experimental
+          head_short=$(git rev-parse --short HEAD)
+          upstream_short=$(git rev-parse --short upstream/experimental)
+          echo "Before merge HEAD: ${head_short}"
+          echo "upstream/experimental: ${upstream_short}"
+          {
+            echo "head_short=${head_short}"
+            echo "upstream_short=${upstream_short}"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Check whether a build is needed
+        id: decide
+        shell: bash
+        run: |
+          if [[ "${GITHUB_EVENT_NAME}" == "workflow_dispatch" ]]; then
+            echo "Manual run: building regardless of upstream state."
+            echo "should_build=true" >> "$GITHUB_OUTPUT"
+          elif git merge-base --is-ancestor upstream/experimental HEAD; then
+            echo "upstream/experimental is already an ancestor of HEAD; skipping remaining steps."
+            echo "should_build=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "New upstream commits detected; continuing."
+            echo "should_build=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Merge upstream experimental
+        if: steps.decide.outputs.should_build == 'true'
+        shell: bash
+        run: |
+          git merge --no-commit --no-ff upstream/experimental
+
+      - name: Update submodules after merge
+        if: steps.decide.outputs.should_build == 'true'
+        shell: bash
+        run: |
+          git submodule update --init --recursive
+
+      - name: Audit and merge Chinese translations
+        id: i18n
+        if: steps.decide.outputs.should_build == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          audit_output=$(python3 -X utf8 tools/i18n/audit.py)
+          printf '%s\n' "$audit_output"
+          initial_missing=$(printf '%s\n' "$audit_output" | awk '/^Missing: / {print $2}')
+          python3 -X utf8 tools/i18n/merge_patch.py
+          python3 -X utf8 tools/i18n/validate_patch.py
+          audit_output=$(python3 -X utf8 tools/i18n/audit.py)
+          printf '%s\n' "$audit_output"
+          total=$(printf '%s\n' "$audit_output" | awk '/^English translatable total: / {print $4}')
+          missing=$(printf '%s\n' "$audit_output" | awk '/^Missing: / {print $2}')
+          translated=$((total - missing))
+          echo "Initial missing count: ${initial_missing}"
+          echo "Final translated count: ${translated}"
+          echo "Final missing count: ${missing}"
+          {
+            echo "translated_count=${translated}"
+            echo "missing_count=${missing}"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Commit and push zh_ch updates
+        if: steps.decide.outputs.should_build == 'true'
+        shell: bash
+        env:
+          UPSTREAM_SHORT: ${{ steps.fetch.outputs.upstream_short }}
+        run: |
+          set -euo pipefail
+          zh_strings="src/android/app/src/main/res/values-b+zh+CN/strings.xml"
+          if git rev-parse -q --verify MERGE_HEAD >/dev/null || ! git diff --quiet -- "$zh_strings"; then
+            git add -A
+            if git rev-parse -q --verify MERGE_HEAD >/dev/null || ! git diff --cached --quiet; then
+              git commit --allow-empty -m "i18n: sync upstream ${UPSTREAM_SHORT} [skip ci]"
+              git push origin HEAD:zh_ch
+            else
+              echo "No changes to commit."
+            fi
+          else
+            echo "No upstream merge or zh-CN strings changes; nothing to push."
+          fi
+
+      - name: Set up cache
+        if: steps.decide.outputs.should_build == 'true'
+        uses: actions/cache@v5
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+            ${{ env.CCACHE_DIR }}
+          key: ${{ runner.os }}-${{ env.OS }}-${{ env.TARGET }}-${{ github.sha }}
+          restore-keys: |
+            ${{ runner.os }}-${{ env.OS }}-${{ env.TARGET }}-
+
+      - name: Install tools
+        if: steps.decide.outputs.should_build == 'true'
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install ccache apksigner -y
+
+      - name: Update Android SDK CMake version
+        if: steps.decide.outputs.should_build == 'true'
+        run: |
+          echo "y" | ${ANDROID_SDK_ROOT}/cmdline-tools/latest/bin/sdkmanager "cmake;3.30.3"
+
+      - name: Build
+        if: steps.decide.outputs.should_build == 'true'
+        run: JAVA_HOME=$JAVA_HOME_17_X64 ./.ci/android.sh
+        env:
+          ANDROID_KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEYSTORE_PASS: ${{ secrets.ANDROID_KEYSTORE_PASS }}
+
+      - name: Pack
+        if: steps.decide.outputs.should_build == 'true'
+        run: ../../../.ci/pack.sh
+        working-directory: src/android/app
+        env:
+          UNPACKED: 1
+
+      - name: Upload
+        if: steps.decide.outputs.should_build == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ env.OS }}-${{ env.TARGET }}
+          path: src/android/app/artifacts/
+
+      - name: Publish Release
+        if: steps.decide.outputs.should_build == 'true'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          UPSTREAM_SHORT: ${{ steps.fetch.outputs.upstream_short }}
+          TRANSLATED_COUNT: ${{ steps.i18n.outputs.translated_count }}
+          MISSING_COUNT: ${{ steps.i18n.outputs.missing_count }}
+        run: |
+          set -euo pipefail
+          tag="zh-${UPSTREAM_SHORT}"
+          git fetch --tags origin
+          if git rev-parse -q --verify "refs/tags/${tag}" >/dev/null; then
+            echo "Tag ${tag} already exists; skipping release."
+            exit 0
+          fi
+
+          mapfile -t apks < <(find src/android/app/artifacts -maxdepth 1 -type f -name '*.apk' | sort)
+          if (( ${#apks[@]} == 0 )); then
+            echo "No APK found in src/android/app/artifacts; cannot publish release." >&2
+            exit 1
+          fi
+
+          notes_file=$(mktemp)
+          {
+            echo "上游提交短哈希：\`${UPSTREAM_SHORT}\`"
+            echo
+            echo "中文覆盖情况：已译 ${TRANSLATED_COUNT} 条 / 缺失 ${MISSING_COUNT} 条"
+            if (( MISSING_COUNT > 0 )); then
+              echo
+              echo "缺失条目暂时显示英文。"
+            fi
+            echo
+            echo "包名：\`io.github.rfandango.azahar.zh\`，可与官方版共存。"
+          } > "${notes_file}"
+
+          gh release create "${tag}" "${apks[@]}" \
+            --target "$(git rev-parse HEAD)" \
+            --title "Azahar RF 中文版 ${UPSTREAM_SHORT}" \
+            --notes-file "${notes_file}"
